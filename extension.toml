@@ -1,7 +1,7 @@
 id = "monokai-vibrant-amped"
 name = "Monokai Vibrant Amped"
-version = "0.0.2"
+version = "0.0.3"
 schema_version = 1
-authors = ["Chadderbox"]
+authors = ["Chadderbox, Monokai Vibrant Amped"]
 description = "A version of Monokai Vibrant Amped, but for Zed!"
-repository = "https://github.com/ceebox/monokai-vibrant-amped-zed"
+repository = "https://github.com/MonokaiVibrantAmped/monokai-vibrant-amped-zed"
